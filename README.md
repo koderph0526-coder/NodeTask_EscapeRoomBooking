@@ -1,5 +1,9 @@
 //Mini setup for node project using express to create a REST Api for eacpe room booking
 
+! Make sure to change the name of this read me to Notes To self or just Notes, and make a seperate readMe for documentation and start up/usage guide.
+
+- Also make another md file for notes on the assignment instructions!
+
 # Node-Express: Escape Room Booking
 
 This seems to have at least two different baseline approaches in method of creating this API, in accordance to what I've understood after several conversations and guiding sessions with different teachers.
